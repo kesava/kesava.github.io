@@ -2,7 +2,10 @@ import Link from 'next/link';
 import { getAllPosts } from '@/lib/blog';
 
 export default function BlogPage() {
-  const posts = getAllPosts();
+  // Essays only: books live under /books and translations under /translations
+  const posts = getAllPosts().filter(
+    (post) => !post.tags?.includes('books') && !post.tags?.includes('translations')
+  );
 
   return (
     <div className="container mx-auto px-6 py-20 max-w-2xl">
