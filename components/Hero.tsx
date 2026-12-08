@@ -32,21 +32,29 @@ export default function Hero() {
             </Link>
           </div>
         </div>
-        <div className="k-panel k-tessellation" aria-hidden="false" style={{ flex: '1 1 300px' }}>
-          <div className="k-cartouche" style={{ textAlign: 'center' }}>
-            <div lang="te" className="k-te" style={{ fontSize: 56, fontWeight: 600, lineHeight: 1.3 }}>
-              పద్యం
+        <div className="k-panel k-tessellation" style={{ flex: '1 1 300px' }}>
+          <Link
+            href="/blog/rivers"
+            className="k-cartouche"
+            style={{ display: 'block', textAlign: 'center', textDecoration: 'none' }}
+          >
+            <div className="k-eyebrow" style={{ marginBottom: 12 }}>
+              From the translations
             </div>
-            <div className="k-mono" style={{ color: 'var(--k-accent)', fontSize: 13, marginTop: 4 }}>
-              padyam
+            <div lang="te" className="k-te" style={{ fontSize: 28, fontWeight: 600, lineHeight: 1.5 }}>
+              నిండునదులపాఱు నిలిచి గంభీరమై
+            </div>
+            <div className="k-mono" style={{ color: 'var(--k-accent)', fontSize: 13, marginTop: 8 }}>
+              Vemana · Rivers
             </div>
             <div
-              className="k-meta"
-              style={{ borderTop: '1px solid var(--k-rule)', marginTop: 16, paddingTop: 12 }}
+              className="k-serif"
+              style={{ borderTop: '1px solid var(--k-rule)', marginTop: 16, paddingTop: 12, fontSize: 18, fontStyle: 'italic' }}
             >
-              verse, rendered into English
+              Full rivers flow full and firm.
             </div>
-          </div>
+            <div className="k-meta" style={{ marginTop: 12 }}>Read the translation →</div>
+          </Link>
         </div>
       </div>
       <div className="k-divider" aria-hidden="true" style={{ marginTop: 56 }} />
