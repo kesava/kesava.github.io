@@ -1,0 +1,39 @@
+---
+title: "The Bhagavad Gita: A Biography"
+date: "2026-06-07"
+excerpt: "Richard H. Davis’s The Bhagavad Gita: A Biography is part of Princeton University Press’s excellent Lives of Great Religious Books series. Rather than explaining what the Gita teaches, Davis asks..."
+tags: ["books"]
+author: "Kesava"
+---
+
+# The Bhagavad Gita: A Biography
+
+By Richard H. Davies
+
+Richard H. Davis’s *The Bhagavad Gita: A Biography* is part of Princeton University Press’s excellent *Lives of Great Religious Books* series. Rather than explaining what the Gita teaches, Davis asks a different question: How has the Gita lived in the world for the last two thousand years? The result is less a commentary on the text and more a history of the people who have read it, translated it, argued about it, and found inspiration in it.
+
+The book moves through six or seven major stages of the Gita’s journey.
+
+It begins with the Gita itself: the famous conversation between Arjuna and Krishna on the battlefield of Kurukshetra. Davis gives a concise overview of scholarly debates about when the text was composed, how it fits into the *Mahabharata*, and why its combination of philosophy, devotion, and action proved so compelling.
+
+One detail I had never fully appreciated before reading this book is just how many layers of narration separate us from the original dialogue. The Bhagavad Gita is not presented as a direct transcript of Krishna speaking to Arjuna. Rather, Krishna speaks to Arjuna on the battlefield; Sanjaya, granted divine sight, witnesses the conversation and recounts it to the blind king Dhritarashtra; the sage Vyasa passes the larger story down to his disciple Vaisampayana, who narrates it at King Janamejaya's court; and finally Ugrasravas Sauti retells that narration to a gathering of sages. 
+
+The result is an elaborate chain of transmission stretching across generations. What begins as a private conversation between a warrior and his charioteer becomes a story heard, remembered, retold, and preserved by successive narrators before eventually reaching us. In a sense, the entire history of the Gita is an extension of that same process, with commentators, translators, reformers, and readers each becoming another link in the chain.
+
+From there he turns to medieval India and the great commentators. Śaṅkara appears prominently, presenting the Gita through the lens of Advaita Vedānta. Davis also spends welcome time on Jñāneśvar (Jnanadeva), whose Marathi retelling brought the text to a much wider audience and helped shape the devotional traditions of western He points out how translations of the Ramayana and Mahabharata into Indian languages usually involve substantial additions, omissions, and reinterpretations of the original text. The Gita largely escaped this process, with Jñāneśvar's Marathi retelling standing as a notable exception.
+
+The next stage is the Gita's voyage to Europe. Beginning with Charles Wilkins's 1785 English translation, Davis traces how the text was received by Orientalists, philosophers, colonial administrators, missionaries, and literary figures. The story is often surprising. Utilitarians such as James Mill and Christian missionaries frequently approached the Gita with preconceived ideas about India, selectively highlighting passages that cast Hindu traditions in a negative light while attributing its loftier philosophical insights to Christian influence or to ideas they considered universal. 
+
+Yet the same text captivated many Western readers. Thinkers and writers such as Emerson, Thoreau, and Walt Whitman found in it a profound spiritual and philosophical vision; Thoreau famously carried the Gita with him to Walden Pond. These parallel streams of criticism, fascination, misunderstanding, and admiration helped establish the Gita as one of the best-known Indian texts in the West. The growing interest in Indian spirituality eventually formed part of the backdrop for Swami Vivekananda's celebrated appearance at the 1893 Parliament of Religions in Chicago and the subsequent growth of Vedanta societies across America.
+
+The most fascinating section may be the Gita's role in modern India. As the independence movement gathered force, thinkers and activists across the political spectrum turned to the Gita for guidance, often drawing radically different conclusions from the same text. Bal Gangadhar Tilak read it as a call to action and duty rather than withdrawal from the world. Revolutionary nationalists and advocates of Hindu organization, including figures associated with Hindu Sanghatan movements and later leaders such as K. B. Hedgewar, found in the Gita a justification for disciplined action in defense of society and nation. Some revolutionaries, including Khudiram Bose, drew inspiration from its teachings on duty and fearlessness in the face of death. The text would later be cited even by Nathuram Godse in explaining his actions. 
+
+Gandhi, meanwhile, pushed in a very different direction. While deeply rooted in Hindu tradition, he insisted that the Gita belonged to humanity as a whole and interpreted the battlefield as an allegory for the moral struggles within every individual. Where others saw Kurukshetra as a justification for struggle in the world, Gandhi increasingly saw it as a struggle within the self. He drew from it a philosophy of selfless action, nonviolence, and spiritual discipline, using it as one of the intellectual foundations of the independence movement. Davis shows how a single text became a common sourcebook for competing visions of India's future, serving as both a spiritual guide and a political resource during a period of immense change.
+
+The final chapters examine the Gita in the modern world. Davis explores the business of translation by comparing several influential versions aimed at very different audiences. J. A. B. van Buitenen represents the scholarly approach, emphasizing philological accuracy and historical context. Stephen Mitchell, who did not work directly from Sanskrit, produced a highly readable and poetic rendering intended for contemporary readers. Sarvepalli Radhakrishnan approached the Gita as a philosopher, presenting it as one of the world's great works of religious and philosophical thought, worthy of standing alongside Plato and other classics of the Western canon. Swami Prabhupada's *Bhagavad Gita As It Is*, by contrast, is an explicitly devotional work, framing the text through the theology of Krishna devotion and becoming one of the most widely distributed editions in history. Through these translations and many others, the Gita has become far more than a Sanskrit scripture. It is now a global text, studied in universities, recited in temples, discussed in yoga studios, carried by spiritual seekers, and invoked in political and cultural life around the world.
+
+One theme that runs throughout the book is that there is no single “correct” Gita. Just as translators inevitably bring their own assumptions, priorities, and philosophies to the text, readers approach it with their own experiences, concerns, and aspirations. A philosopher finds metaphysics, a devotee finds bhakti, a political activist finds a call to action, and a spiritual seeker finds guidance for inner life. The remarkable thing is that the Gita seems capable of speaking to all of them. The Gita serves both groups—those who interpret it and those who seek meaning from it—with unusual generosity.
+
+The book is short, accessible, and highly readable. It does not provide a deep philosophical analysis of the Gita itself, nor does it attempt to resolve debates about what the text truly means. Instead, it tells the remarkable story of how a seven-hundred-verse dialogue became one of the most influential religious texts in the world.
+
+Recommended.

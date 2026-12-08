@@ -3,22 +3,15 @@
 @tailwind utilities;
 
 :root {
-  --background: #fffef9;
-  --foreground: #262626;
-  --heading: #0a0a0a;
-  --text-secondary: #525252;
-  --accent: #8b4513;
-  --font-playfair: 'Playfair Display', serif;
-  --font-lora: 'Lora', serif;
-  --font-code: 'Crimson Text', Georgia, serif;
-}
-
-.dark {
-  --background: #1a1a1a;
-  --foreground: #e8e6e3;
-  --heading: #f5f5f5;
-  --text-secondary: #a3a3a3;
-  --accent: #d4a574;
+  /* Kalamkari tokens (kalamkari.css); light only, no dark mode */
+  --background: var(--k-cotton);
+  --foreground: var(--k-ink-2);
+  --heading: var(--k-ink);
+  --text-secondary: var(--k-ink-3);
+  --accent: var(--k-accent);
+  --font-playfair: 'Newsreader', Georgia, serif;
+  --font-lora: 'Newsreader', Georgia, serif;
+  --font-code: 'IBM Plex Mono', ui-monospace, monospace;
 }
 
 body {
@@ -368,6 +361,91 @@ pre code {
   .prose-translation > *:not(pre) {
     grid-column: 1 / -1;
   }
+}
+
+/* ---- Kalamkari overrides (DESIGN.md): square, flat, no gradients, no filigree on code ---- */
+pre::before,
+.prose pre::before,
+.dark pre::before,
+.dark .prose pre::before {
+  content: none;
+  display: none;
+}
+
+pre,
+.prose pre {
+  border-radius: 0;
+  border: 1px solid var(--k-ink);
+  box-shadow: none;
+  background: var(--k-paper);
+  color: var(--k-ink);
+  font-family: var(--k-mono);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  padding: 24px;
+}
+
+/* Translations are verse, not code: serif with Telugu fallback */
+.prose-translation pre {
+  font-family: var(--k-serif), var(--k-telugu);
+  font-size: 1.125rem;
+  line-height: 1.8;
+}
+
+code,
+.prose code {
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--k-paper);
+  border: 1px solid var(--k-rule);
+  color: var(--k-ink);
+  font-family: var(--k-mono);
+  font-size: 0.85em;
+  font-weight: 400;
+  padding: 1px 6px;
+}
+
+pre code,
+.prose pre code {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: inherit;
+}
+
+.prose,
+.prose p,
+.prose li {
+  color: var(--k-ink-2);
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4,
+.prose strong,
+.prose b {
+  color: var(--k-ink);
+}
+
+.prose a {
+  color: var(--k-accent);
+}
+
+.prose blockquote {
+  border-left: 3px double var(--k-ink);
+  color: var(--k-ink-2);
+}
+
+.prose p::first-letter,
+.prose p:first-of-type::first-letter {
+  color: var(--k-accent) !important;
+}
+
+:focus-visible {
+  outline: 2px solid var(--k-accent);
+  outline-offset: 3px;
 }
 
 @layer utilities {
