@@ -20,6 +20,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'ramayana-retold-by-krishna-dharma',
     year: '2026',
+    recommendationLevel: 'recommended',
   },
   {
     id: 'the-great-debate',
@@ -29,6 +30,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'the-great-debate',
     year: '2026',
+    recommendationLevel: 'recommended',
   },
   {
     id: 'arbitrary-lines',
@@ -38,6 +40,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'arbitrary-lines',
     year: '2026',
+    recommendationLevel: 'highly_recommended',
   },
   {
     id: 'among-the-believers',
@@ -47,6 +50,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'among-the-believers',
     year: '2026',
+    recommendationLevel: 'recommended',
   },
   {
     id: 'a-new-world-begins',
@@ -65,6 +69,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'the-scout-mindset',
     year: '2026',
+    recommendationLevel: 'highly_recommended',
   },
   {
     id: 'a-human-history-of-emotion',
@@ -92,6 +97,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'seeing-what-others-dont-the-remarkable-ways-we-gain-insights',
     year: '2026',
+    recommendationLevel: 'recommended',
   },
   {
     id: 'the-lost-history-of-liberalism',
@@ -119,6 +125,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'inventing-the-renaissance',
     year: '2026',
+    recommendationLevel: 'highly_recommended',
   },
   {
     id: 'the-undoing-project',
@@ -128,6 +135,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'the-undoing-project',
     year: '2026',
+    recommendationLevel: 'highly_recommended',
   },
   {
     id: 'rising-tide-the-great-mississippi-flood-of-1927',
@@ -137,6 +145,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'rising-tide-the-great-mississippi-flood-of-1927',
     year: '2026',
+    recommendationLevel: 'recommended',
   },
   {
     id: 'john-adams',
@@ -164,6 +173,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'the-bhagavad-gita-a-biography',
     year: '2026',
+    recommendationLevel: 'recommended',
   },
   {
     id: 'skunk-works-a-personal-memoir-of-my-years-at-lockheed',
@@ -173,6 +183,7 @@ export const books: Book[] = [
     tags: ['books'],
     slug: 'skunk-works-a-personal-memoir-of-my-years-at-lockheed',
     year: '2026',
+    recommendationLevel: 'highly_recommended',
   },
   {
     id: 'the-buddha-and',
